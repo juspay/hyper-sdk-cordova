@@ -2,6 +2,8 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [3.0.23](https://github.com/juspay/hyper-sdk-cordova/compare/v3.0.22...v3.0.23) (2026-12-09)
+
 ### [3.0.22](https://github.com/juspay/hyper-sdk-cordova/compare/v3.0.21...v3.0.22) (2026-11-12)
 
 
